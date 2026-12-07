@@ -1,0 +1,3 @@
+# Keep every file byte-identical on every machine: install.ps1 needs CRLF and a UTF-8 BOM, the .bat files
+# need CRLF and plain ASCII (no BOM), and the patch file is binary.
+* -text
