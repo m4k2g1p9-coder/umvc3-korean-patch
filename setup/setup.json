@@ -1,0 +1,60 @@
+{
+    "title":  "ULTIMATE MARVEL VS. CAPCOM 3 한국어 패치",
+    "games":  [
+                  {
+                      "name":  "ULTIMATE MARVEL VS. CAPCOM 3",
+                      "detect":  [
+                                     "nativePCx64\\ui"
+                                 ],
+                      "detectAny":  [
+                                        "nativePCx64\\ui\\cmn.arc",
+                                        "umvc3.exe"
+                                    ],
+                      "steamDirs":  [
+                                        "ULTIMATE MARVEL VS. CAPCOM 3"
+                                    ],
+                      "process":  [
+                                      "umvc3"
+                                  ],
+                      "actions":  [
+                                      {
+                                          "id":  "install",
+                                          "label":  "설치",
+                                          "run":  "install.ps1",
+                                          "args":  [
+                                                       "-Action",
+                                                       "Install",
+                                                       "-GameRoot",
+                                                       "{dir}"
+                                                   ],
+                                          "done":  "설치를 마쳤습니다."
+                                      },
+                                      {
+                                          "id":  "restore",
+                                          "label":  "원본 복원",
+                                          "run":  "install.ps1",
+                                          "args":  [
+                                                       "-Action",
+                                                       "Restore",
+                                                       "-GameRoot",
+                                                       "{dir}"
+                                                   ],
+                                          "confirm":  "한글패치를 지우고 원본으로 되돌릴까요?",
+                                          "done":  "원본으로 되돌렸습니다."
+                                      },
+                                      {
+                                          "id":  "check",
+                                          "label":  "상태 확인",
+                                          "run":  "install.ps1",
+                                          "args":  [
+                                                       "-Action",
+                                                       "Check",
+                                                       "-GameRoot",
+                                                       "{dir}"
+                                                   ],
+                                          "done":  "상태 확인을 마쳤습니다. 아래 기록을 보세요."
+                                      }
+                                  ]
+                  }
+              ]
+}
